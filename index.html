@@ -1,11 +1,10 @@
-
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Política de Privacidade do aplicativo Gastei.">
-  <title>Política de Privacidade | Gastei</title>
+  <title>Política de Privacidade - Gastei</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -16,12 +15,59 @@
       color: #333;
       background: #fff;
     }
-    h1, h2 { color: #176b45; }
-    h1 { line-height: 1.2; }
-    a { color: #176b45; }
+    h1, h2, h3 {
+      color: #176b45;
+    }
+    h1 {
+      margin-bottom: 8px;
+    }
+    h2 {
+      margin-top: 32px;
+      padding-top: 8px;
+      border-top: 1px solid #eee;
+    }
+    h3 {
+      margin-top: 20px;
+      font-size: 1.05em;
+    }
+    a {
+      color: #176b45;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    code {
+      background: #f4f6f5;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-size: 0.92em;
+    }
+    .toc {
+      background: #f8fbf9;
+      border: 1px solid #d9ebe1;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    .toc h2 {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+      font-size: 1.1em;
+    }
+    .toc ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .toc li {
+      margin-bottom: 4px;
+    }
     footer {
-      margin-top: 40px;
-      padding-top: 20px;
+      margin-top: 48px;
+      padding-top: 16px;
       border-top: 1px solid #ddd;
       color: #666;
       font-size: 14px;
@@ -29,172 +75,203 @@
   </style>
 </head>
 <body>
-
   <h1>Política de Privacidade do Gastei</h1>
-  <p><strong>Última atualização:</strong> 26 de novembro de 2026.</p>
+  <!-- Atualizar a data abaixo para a data efetiva da publicação caso seja publicada após 4 de dezembro de 2026 -->
+  <p><strong>Data desta revisão:</strong> 4 de dezembro de 2026. <em>(Caso a publicação ocorra em data posterior, esta data deve ser atualizada para corresponder à data real da publicação.)</em></p>
 
-  <p>
-    Esta Política de Privacidade explica como o aplicativo Gastei
-    trata as informações dos usuários. Nosso objetivo é oferecer
-    transparência sobre os dados utilizados e como eles são
-    processados.
-  </p>
+  <p>Esta Política de Privacidade descreve como o aplicativo <strong>Gastei</strong> (em suas versões Web/PWA e Android, incluindo os recursos opcionais do plano <strong>Gastei Premium</strong>) trata dados pessoais e financeiros durante o uso do aplicativo, em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD) e com os requisitos aplicáveis da Google Play.</p>
 
-  <h2>1. Sobre o aplicativo</h2>
-  <p>
-    O Gastei é um aplicativo de controle de despesas pessoais.
-    Atualmente, o aplicativo funciona sem necessidade de cadastro
-    ou criação de conta.
-  </p>
+  <nav class="toc" aria-label="Índice da Política de Privacidade">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#sobre-o-gastei">Sobre o Gastei</a></li>
+      <li><a href="#informacoes-e-finalidades">Informações tratadas e finalidades do tratamento</a></li>
+      <li><a href="#armazenamento-local">Armazenamento local e backup do sistema Android</a></li>
+      <li><a href="#analise-comprovantes">Leitura por OCR e análise de comprovantes com IA</a></li>
+      <li><a href="#captura-notificacoes">Captura opcional de notificações financeiras (Android Premium)</a></li>
+      <li><a href="#assinatura-billing">Assinatura Premium e Google Play Billing</a></li>
+      <li><a href="#backup-google-drive">Backup criptografado no Google Drive</a></li>
+      <li><a href="#compartilhamento-terceiros">Compartilhamento com terceiros e links oficiais</a></li>
+      <li><a href="#publicidade-admob">Publicidade, Google AdMob e consentimento (UMP)</a></li>
+      <li><a href="#seguranca">Segurança das informações</a></li>
+      <li><a href="#retencao">Retenção e prazos de armazenamento</a></li>
+      <li><a href="#revogacao-e-exclusao">Revogação de consentimento, interrupção de captura e exclusão de dados</a></li>
+      <li><a href="#direitos-usuario">Direitos do titular dos dados (LGPD)</a></li>
+      <li><a href="#criancas-adolescentes">Privacidade de crianças e adolescentes</a></li>
+      <li><a href="#alteracoes">Alterações nesta Política de Privacidade</a></li>
+      <li><a href="#contato">Contato e identificação do responsável</a></li>
+    </ol>
+  </nav>
 
-  <h2>2. Informações tratadas pelo aplicativo</h2>
-  <p>
-    Ao utilizar o Gastei, o usuário pode inserir informações sobre
-    suas despesas, como valores, datas, descrições, estabelecimentos
-    e categorias, além de imagens de comprovantes e notas fiscais.
-  </p>
-  <p>
-    Essas informações são utilizadas para organizar e apresentar
-    os registros financeiros do próprio usuário.
-  </p>
+  <h2 id="sobre-o-gastei">1. Sobre o Gastei</h2>
+  <p>O <strong>Gastei</strong> é um aplicativo de controle financeiro pessoal projetado com arquitetura prioritariamente local (<em>local-first</em>). O aplicativo não exige criação de conta própria, login com senha no servidor do Gastei nem mantém um banco de dados remoto permanente com seu histórico financeiro.</p>
+  <p>Determinadas funcionalidades conectadas — validação de assinatura via Google Play, análise assistida por inteligência artificial (IA) de comprovantes ou notificações financeiras, backup criptografado opcional no Google Drive e exibição de anúncios na versão gratuita para Android — envolvem comunicação com o servidor intermediário (<em>proxy</em>) do Gastei ou diretamente com serviços do Google, nos estritos termos descritos abaixo.</p>
 
-  <h2>3. Armazenamento local</h2>
-  <p>
-    Os registros de despesas e as imagens dos comprovantes são
-    armazenados localmente no dispositivo do usuário, utilizando
-    o armazenamento do próprio aplicativo.
-  </p>
-  <p>
-    Algumas informações técnicas de funcionamento, como contadores
-    relacionados à frequência de anúncios, também podem ser
-    armazenadas localmente.
-  </p>
+  <h2 id="informacoes-e-finalidades">2. Informações tratadas e finalidades do tratamento</h2>
+  <p>Para maior transparência, separamos os dados tratados pelo Gastei conforme sua natureza e finalidade:</p>
 
-  <h2>4. Leitura e análise de comprovantes</h2>
-  <p>
-    O aplicativo utiliza tecnologia de reconhecimento de texto
-    para extrair informações de comprovantes.
-  </p>
-  <p>
-    Além do reconhecimento local, as imagens dos comprovantes e
-    informações extraídas, como texto reconhecido, valor, data,
-    estabelecimento e categoria, podem ser enviadas ao servidor
-    do Gastei para análise automatizada por inteligência artificial.
-  </p>
-  <p>
-    Essa análise utiliza a tecnologia Google Gemini, fornecida
-    pelo Google. Portanto, informações presentes nos comprovantes
-    podem ser processadas pelos serviços do Google para realizar
-    essa funcionalidade.
-  </p>
-
-  <h2>5. Compartilhamento com terceiros</h2>
-  <p>
-    O Gastei utiliza serviços de terceiros para oferecer algumas
-    de suas funcionalidades:
-  </p>
+  <h3>2.1. Dados financeiros (inseridos ou importados por você)</h3>
   <ul>
-    <li>
-      <strong>Google Gemini:</strong> utilizado para análise
-      automatizada de imagens e informações de comprovantes.
-    </li>
-    <li>
-      <strong>Google AdMob:</strong> utilizado para disponibilizar
-      anúncios na versão Android do aplicativo.
-    </li>
-    <li>
-      <strong>Google User Messaging Platform (UMP):</strong>
-      utilizado para gerenciar solicitações de consentimento
-      relacionadas à publicidade, quando aplicável.
+    <li><strong>Quais dados:</strong> despesas e lançamentos (valores, datas, estabelecimentos, descrições, categorias padrão ou personalizadas, formas de pagamento, observações), contas e lançamentos recorrentes, metas e orçamentos mensais, imagens e texto extraído por OCR de comprovantes financeiros e, quando habilitada no Android Premium, dados de notificações financeiras selecionadas para revisão.</li>
+    <li><strong>Finalidades:</strong> permitir o registro, a categorização, o acompanhamento de orçamento, a detecção local de possíveis duplicidades, a extração assistida de campos via OCR/IA quando solicitada ou consentida por você, a exportação manual de relatórios disponíveis na interface (planilha CSV/Excel ou PDF) e a geração de backup criptografado opcional no seu Google Drive.</li>
+    <li><strong>Uso restrito:</strong> dados financeiros não são vendidos e não são utilizados pelo Gastei para perfilamento ou segmentação publicitária.</li>
+  </ul>
+
+  <h3>2.2. Dados operacionais, técnicos e de assinatura</h3>
+  <ul>
+    <li><strong>Quais dados:</strong> token de compra do Google Play (<code>purchaseToken</code>) e token temporário de acesso Premium em memória (<code>entitlementToken</code>); contador diário local de uso de análises de comprovantes com IA; metadados técnicos de estado do backup no Google Drive (rótulo de fabricante e modelo do aparelho — <code>deviceLabel</code>, endereço de e-mail ou nome de exibição da conta Google quando retornado pela API, <code>contentHash</code> SHA-256 e datas/status de sincronização); contadores e códigos técnicos locais da fila de notificações (como quantidade de descartes por fila cheia, códigos de erro de gravação ou descriptografia e carimbos de data/hora); preferências locais de interface e frequência; e registros voláteis em memória RAM no servidor para controle de limite de requisições (por endereço IP ou hash de token) e cache temporário de análises.</li>
+    <li><strong>Finalidades:</strong> validar e manter o status da assinatura Premium, aplicar limites diários e prevenir abusos ou sobrecarga do servidor, garantir integridade e continuidade dos backups, diagnosticar falhas técnicas de armazenamento ou descriptografia e melhorar a estabilidade do aplicativo.</li>
+  </ul>
+
+  <h3>2.3. Dados publicitários (exclusivamente na versão Android gratuita)</h3>
+  <ul>
+    <li><strong>Quais dados:</strong> informações técnicas tratadas pelo SDK do Google Mobile Ads (AdMob) e pelo SDK Google UMP (<em>User Messaging Platform</em>), tais como identificadores publicitários e do dispositivo, endereço IP, interações com anúncios, diagnósticos técnicos e sinalização do estado de consentimento do usuário.</li>
+    <li><strong>Finalidades:</strong> gerenciar a coleta de consentimento quando aplicável, exibir banners publicitários na versão gratuita para Android, controlar frequência de exibição e realizar medição técnica e prevenção a fraudes em anúncios, conforme suas escolhas e as políticas do Google.</li>
+    <li><strong>Escopo:</strong> recursos publicitários são desativados para assinantes Premium ativos e não estão presentes na versão Web/PWA.</li>
+  </ul>
+
+  <h2 id="armazenamento-local">3. Armazenamento local e backup do sistema Android</h2>
+  <p>Seus dados financeiros principais ficam armazenados localmente no dispositivo:</p>
+  <ul>
+    <li><strong>Armazenamento da interface Web/PWA e WebView (<code>IndexedDB</code> e <code>localStorage</code>):</strong> armazena lançamentos, categorias personalizadas, recorrências, orçamentos, imagens/metadados de comprovantes vinculados às despesas, preferências do usuário, contador diário de análises por IA, histórico local de mensagens analíticas e contadores locais de frequência.</li>
+    <li><strong>Armazenamento nativo Android:</strong> quando utilizados os recursos correspondentes, o app armazena a fila criptografada de notificações em banco SQLite privado (<code>gastei_notif_queue.db</code>) e preferências/estados internos em arquivos <code>SharedPreferences</code> privados (como preferências de captura, estado do backup no Google Drive, arquivo temporário de preparo de backup e cópia encapsulada da chave de backup).</li>
+  </ul>
+  <p><strong>Aviso sobre o backup automático do sistema Android:</strong> o aplicativo declara <code>android:allowBackup="true"</code> no manifesto Android. As regras nativas de exclusão de backup do sistema (<code>backup_rules.xml</code> e <code>data_extraction_rules.xml</code>) excluem explicitamente o banco SQLite da fila de notificações e os arquivos nativos de configuração/preparo do backup no Google Drive. Contudo, os diretórios de armazenamento interno da WebView (onde residem o <code>IndexedDB</code> e o <code>localStorage</code>) não constam listados nessas regras XML específicas; portanto, caso o backup automático do sistema Android esteja ativo no seu aparelho, dados mantidos na WebView podem ser incluídos no backup do próprio sistema operacional conforme a configuração do Android e do fabricante do dispositivo.</p>
+
+  <h2 id="analise-comprovantes">4. Leitura por OCR e análise de comprovantes com IA</h2>
+  <p>Ao enviar ou fotografar um comprovante para preenchimento automático:</p>
+  <ul>
+    <li>O aplicativo executa primeiro um processamento local de reconhecimento óptico de caracteres (OCR) no dispositivo.</li>
+    <li>Quando a verificação inteligente por IA é acionada, a imagem do comprovante (redimensionada e comprimida em JPEG, limitada a aproximadamente 3,55 MB em base64), o texto bruto extraído pelo OCR (limitado a 6.000 caracteres) e um resumo estruturado do OCR são enviados por conexão criptografada (HTTPS) ao servidor do Gastei, que encaminha os dados à API do <strong>Google Gemini</strong> para extrair estabelecimento, valor, data, forma de pagamento e categoria sugerida.</li>
+    <li><strong>Limites diários atuais de análise de comprovantes por IA:</strong>
+      <ul>
+        <li><strong>Plano gratuito (Free):</strong> até <strong>2 análises por dia</strong>.</li>
+        <li><strong>Plano Premium ativo:</strong> até <strong>20 análises por dia</strong>.</li>
+      </ul>
+      O controle desse limite diário é feito localmente no dispositivo por meio de contador armazenado em <code>localStorage</code>. Após atingir o limite diário do seu plano, o usuário continua podendo <strong>cadastrar e gerenciar despesas manualmente</strong> normalmente no aplicativo.
     </li>
   </ul>
-  <p>
-    Esses serviços podem processar informações técnicas e dados
-    necessários à prestação de suas funcionalidades, conforme
-    suas próprias políticas e condições.
-  </p>
 
-  <h2>6. Publicidade</h2>
-  <p>
-    A versão Android do Gastei pode exibir anúncios fornecidos
-    pelo Google AdMob.
-  </p>
-  <p>
-    Para disponibilizar, limitar e medir anúncios, o Google
-    poderá tratar informações como identificadores do dispositivo,
-    interações com anúncios, dados de diagnóstico e outras
-    informações previstas nas políticas do serviço.
-  </p>
-  <p>
-    Quando necessário, o aplicativo utiliza mecanismos de
-    consentimento para permitir que o usuário gerencie suas
-    escolhas relacionadas à publicidade.
-  </p>
+  <h2 id="captura-notificacoes">5. Captura opcional de notificações financeiras (Android Premium)</h2>
+  <p>A captura automática de notificações financeiras é um recurso <strong>exclusivo da versão Android para assinantes Gastei Premium ativos</strong>, desabilitado por padrão e totalmente opcional.</p>
+  <ul>
+    <li><strong>Ativação condicionada:</strong> o recurso só opera quando há assinatura Premium válida, consentimento explícito registrado no aplicativo, permissão de acesso às notificações concedida por você nas configurações do Android (<code>NotificationListenerService</code>) e seleção ativa dos aplicativos financeiros permitidos.</li>
+    <li><strong>Filtragem local prévia:</strong> apenas notificações originadas dos aplicativos bancários ou de pagamento selecionados por você são aceitas pelo serviço nativo, passando ainda por regras locais de descarte para avisos irrelevantes (como notificações de grupo, carregamento ou conteúdo sem valor monetário).</li>
+    <li><strong>Sanitização local e limitações conhecidas:</strong> antes de gravar na fila local, o aplicativo aplica sanitização automática (<code>NotificationContentSanitizer</code>) para mascarar URLs, endereços de e-mail, números de CPF ou CNPJ formatados ou acompanhados de rótulo, números de agência/conta rotulados, códigos de segurança/OTP e números de cartão entre 13 e 19 dígitos (preservando apenas os 4 últimos dígitos). <strong>Limitação importante:</strong> a sanitização atual não mascara nomes de pessoas físicas, chaves Pix baseadas em CPF sem formatação/rótulo ou números de telefone celular que eventualmente constem no texto da notificação enviada pelo banco.</li>
+    <li><strong>Fila local criptografada:</strong> título e corpo sanitizados são cifrados localmente com <strong>AES-256-GCM</strong> usando chave mantida no <strong>Android Keystore</strong> e gravados no banco privado <code>gastei_notif_queue.db</code>. Metadados operacionais necessários para controle de fila, desduplicação e exibição (como pacote/nome do app de origem, identificador e tag da notificação, horário de postagem <code>post_time_ms</code>, hash SHA-256 sem <em>salt</em> do conteúdo sanitizado para evitar duplicidade, contador de tentativas e timestamps) ficam armazenados em texto simples no SQLite privado do aplicativo.</li>
+    <li><strong>Análise no servidor e pré-filtro antes da IA:</strong> quando o aplicativo envia itens pendentes para análise no servidor do Gastei, um pré-filtro determinístico local no servidor avalia primeiro o conteúdo sanitizado. Mensagens inequivocamente não relacionadas a despesas (como entradas/recebimentos inequívocos, propagandas ou avisos informativos sem saída financeira) são classificadas localmente e descartadas sem chamada à IA. As demais seguem para análise pelo <strong>Google Gemini</strong> contendo apenas: título sanitizado (limitado a 200 caracteres no servidor / 240 no app), corpo sanitizado (limitado a 700 caracteres no servidor / 1.600 no app), nome e pacote do aplicativo de origem, identificador do evento e ano de referência derivado de <code>post_time_ms</code>.</li>
+    <li><strong>Revisão manual obrigatória:</strong> nenhuma notificação é lançada automaticamente como despesa definitiva sem antes passar pela tela de revisão do aplicativo para sua confirmação ou descarte.</li>
+  </ul>
 
-  <h2>7. Segurança e retenção das informações</h2>
-  <p>
-    Adotamos medidas técnicas para proteger as informações
-    tratadas pelo aplicativo.
-  </p>
-  <p>
-    Os registros de despesas são mantidos no armazenamento local
-    do dispositivo até que sejam excluídos pelo usuário ou que
-    os dados do aplicativo sejam removidos do dispositivo.
-  </p>
-  <p>
-    As informações enviadas para análise por inteligência
-    artificial são processadas pelos serviços envolvidos.
-    A retenção e o tratamento por esses fornecedores seguem
-    também as respectivas políticas e condições de serviço.
-  </p>
+  <h2 id="assinatura-billing">6. Assinatura Premium e Google Play Billing</h2>
+  <p>As assinaturas do plano Gastei Premium no Android são processadas diretamente pelo <strong>Google Play Billing</strong>. O Gastei não coleta nem tem acesso a números de cartão de crédito, dados bancários de cobrança ou CPF de faturamento.</p>
+  <p>Para validar e reconhecer sua assinatura nos recursos que dependem do servidor (como a análise em lote de notificações), o aplicativo envia o <code>purchaseToken</code> fornecido pela Google Play ao endpoint <code>/api/billing/verify</code> do servidor do Gastei. O servidor consulta a <strong>Google Play Developer API</strong> (<code>subscriptionsv2</code> e reconhecimento da compra quando aplicável) e emite um token temporário de autorização (<code>entitlementToken</code> em formato JWT assinado com HMAC-SHA256) com validade máxima de <strong>1 hora</strong>, mantido exclusivamente na memória RAM da sessão do aplicativo, sem gravação em disco.</p>
 
-  <h2>8. Direitos do usuário</h2>
-  <p>
-    Nos termos da Lei Geral de Proteção de Dados Pessoais (LGPD),
-    o usuário pode solicitar informações sobre o tratamento de
-    seus dados, bem como exercer os direitos aplicáveis, incluindo
-    acesso, correção e eliminação de dados pessoais, quando cabível.
-  </p>
-  <p>
-    O usuário também pode excluir seus registros diretamente
-    pelo aplicativo, utilizando as funcionalidades disponíveis.
-  </p>
-  <p>
-    Para solicitações ou dúvidas sobre privacidade, entre em
-    contato pelo endereço informado ao final desta política.
-  </p>
+  <h2 id="backup-google-drive">7. Backup criptografado no Google Drive</h2>
+  <p>O Gastei oferece um recurso opcional para salvar e restaurar backups dos seus dados financeiros na sua própria conta do Google Drive.</p>
+  <ul>
+    <li><strong>Escopo mínimo solicitado:</strong> o aplicativo solicita exclusivamente o escopo <code>https://www.googleapis.com/auth/drive.appdata</code>, que limita o acesso à pasta oculta e isolada do aplicativo (<code>appDataFolder</code>) no seu Google Drive, sem permissão para ler, listar ou modificar seus demais arquivos pessoais no Drive.</li>
+    <li><strong>Consulta de identificação da conta conectada:</strong> para exibir na tela de configurações qual conta Google está vinculada ao backup, o aplicativo realiza a chamada <code>drive/v3/about?fields=user(emailAddress,displayName)</code> usando a mesma autorização. Conforme a documentação oficial da Google Drive API v3 para <code>about.get</code>, o escopo <code>drive.appdata</code> consta entre os escopos aceitos para essa consulta; caso políticas da conta Google ou restrições do fluxo de autorização impeçam o retorno de algum desses campos, o aplicativo trata a ausência normalmente (<code>null</code>) sem interromper o backup.</li>
+    <li><strong>Arquitetura de cifragem local antes do envio:</strong> não utilizamos a expressão "criptografia ponta a ponta" por se tratar de backup individual do próprio usuário em sua nuvem pessoal, e esclarecemos exatamente os limites técnicos do modelo adotado:
+      <ul>
+        <li>Antes de sair do dispositivo, o conteúdo financeiro (pacote estruturado em JSON contendo despesas, categorias, recorrências, orçamentos, hash SHA-256 <code>contentHash</code> e eventuais comprovantes incluídos dentro dos limites de até 3 MB por comprovante e 12 MB no total) é cifrado localmente com <strong>AES-256-GCM</strong> utilizando uma chave aleatória de dados de 256 bits (<strong>DEK</strong>), vetor de inicialização (IV) aleatório de 12 bytes, tag de autenticação GCM de 128 bits e dados autenticados adicionais (<code>gastei-backup-payload-v1|&lt;schemaVersion&gt;|&lt;contentHash&gt;</code>).</li>
+        <li>A <strong>senha de recuperação</strong> definida por você (mínimo de 8 caracteres) nunca é gravada no dispositivo nem enviada ao servidor do Gastei ou ao Google Drive. A partir dela, uma chave mestra (<strong>KEK</strong>) é derivada localmente com <strong>PBKDF2-HMAC-SHA256</strong> (<code>310.000</code> iterações e <em>salt</em> aleatório de <code>16</code> bytes) para encapsular a DEK com <strong>AES-256-GCM</strong> (IV de 12 bytes, tag de 128 bits e AAD <code>gastei-backup-key-v1</code>).</li>
+        <li>Para possibilitar backups automáticos periódicos em segundo plano no Android via <strong>WorkManager</strong> (aproximadamente a cada 24 horas) sem armazenar sua senha de recuperação nem a DEK em texto claro, uma segunda cópia encapsulada da DEK é cifrada com <strong>AES-256-GCM</strong> por uma chave criptográfica não exportável gerada no <strong>Android Keystore</strong> (<code>gastei_backup_dek_wrap_v1</code>), armazenando localmente apenas os bytes encapsulados e o IV correspondente. Se a chave do Android Keystore for invalidada pelo sistema, os backups automáticos são pausados até que você informe novamente sua senha de recuperação.</li>
+      </ul>
+    </li>
+    <li><strong>Dados não criptografados no arquivo de backup e limites de confidencialidade:</strong> embora o conteúdo financeiro permaneça cifrado, os metadados do envelope e do arquivo armazenado no Google Drive permanecem legíveis para permitir identificação, validação e rotação de versões — incluindo versão do formato e do esquema (<code>format</code>, <code>formatVersion</code>, <code>schemaVersion</code>), data de criação (<code>createdAt</code>), hash de integridade (<code>contentHash</code>), rótulo do aparelho (<code>deviceLabel</code> com fabricante e modelo), nome do arquivo (<code>gastei-backup-v1-&lt;UTC&gt;.json</code>), tamanho, data de modificação, propriedades da pasta do app (<code>appProperties</code>), <em>salt</em>, número de iterações PBKDF2 e IVs. A segurança da restauração depende da robustez da senha de recuperação escolhida e da segurança física e lógica do seu dispositivo. Caso você esqueça a senha de recuperação, o backup cifrado não poderá ser descriptografado.</li>
+    <li><strong>Rotação de versões:</strong> o Gastei mantém automaticamente no máximo as <strong>10 versões</strong> mais recentes no <code>appDataFolder</code>, removendo versões excedentes mais antigas a cada novo envio bem-sucedido.</li>
+  </ul>
 
-  <h2>9. Privacidade de crianças e adolescentes</h2>
-  <p>
-    O Gastei não foi desenvolvido especificamente para crianças.
-    Pais ou responsáveis que tenham dúvidas sobre o tratamento
-    de informações de menores podem entrar em contato conosco.
-  </p>
+  <h2 id="compartilhamento-terceiros">8. Compartilhamento com terceiros e links oficiais</h2>
+  <p>O Gastei não comercializa, aluga ou cede dados pessoais a corretores de dados. O compartilhamento ocorre apenas quando necessário para executar funcionalidades específicas escolhidas ou aplicáveis ao seu uso:</p>
+  <ul>
+    <li><strong>Google Gemini API:</strong> recebe imagens de comprovantes redimensionadas + texto OCR (quando você aciona a análise de comprovantes) ou texto sanitizado de notificações financeiras (quando você ativa a captura no Android Premium e o item não é descartado pelo pré-filtro), sempre por meio do servidor proxy do Gastei. Termos aplicáveis: <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Termos da API Google Gemini</a>.</li>
+    <li><strong>Google Play / Google Play Developer API:</strong> validação e reconhecimento de assinaturas do Gastei Premium por meio do <code>purchaseToken</code>. Termos aplicáveis: <a href="https://play.google.com/intl/pt-BR_br/about/play-terms/" target="_blank" rel="noopener noreferrer">Termos de Serviço do Google Play</a>.</li>
+    <li><strong>Google Drive API:</strong> armazenamento e leitura dos arquivos de backup cifrados dentro de <code>appDataFolder</code> mediante sua autorização explícita no escopo <code>drive.appdata</code>. O uso de informações obtidas via APIs do Google observa a <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, incluindo os requisitos de Uso Limitado (<em>Limited Use</em>).</li>
+    <li><strong>Google AdMob e Google UMP (somente Android gratuito):</strong> carregamento de anúncios em banner e gestão de consentimento publicitário. Informações sobre como o Google utiliza dados em sites e apps parceiros: <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" target="_blank" rel="noopener noreferrer">Como o Google usa informações de sites ou apps que utilizam nossos serviços</a> e <a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.</li>
+  </ul>
 
-  <h2>10. Alterações nesta política</h2>
-  <p>
-    Esta Política de Privacidade poderá ser atualizada para
-    refletir mudanças nas funcionalidades do aplicativo,
-    nos serviços utilizados ou nas exigências legais.
-    A versão atualizada será publicada nesta página.
-  </p>
+  <h2 id="publicidade-admob">9. Publicidade, Google AdMob e consentimento (UMP)</h2>
+  <p>Na versão gratuita para Android, o aplicativo integra os SDKs <strong>Google Mobile Ads (AdMob)</strong> e <strong>Google User Messaging Platform (UMP)</strong>.</p>
+  <ul>
+    <li><strong>Formato atual:</strong> no estado atual do aplicativo Android, apenas banners publicitários estão ativos no provedor nativo de anúncios.</li>
+    <li><strong>Consentimento e personalização:</strong> antes da inicialização dos anúncios, o aplicativo consulta o SDK UMP para apresentar, quando exigido pela legislação ou política aplicável da sua região, o formulário de consentimento para anúncios. Quando exigido pelas normas da sua região, o aplicativo disponibiliza na tela de Histórico o botão <strong>Privacidade e consentimento</strong> para que você revise ou altere suas escolhas de anúncios. O comportamento de anúncios personalizados ou não personalizados depende do resultado do fluxo de consentimento do Google UMP e das escolhas registradas por você.</li>
+    <li><strong>Assinantes Premium e Web/PWA:</strong> assinantes Gastei Premium ativos e usuários da versão Web/PWA não recebem anúncios pelo AdMob.</li>
+  </ul>
 
-  <h2>11. Contato</h2>
-  <p>
-    Para dúvidas, solicitações ou assuntos relacionados à
-    privacidade e proteção de dados, entre em contato:
-  </p>
-  <p>
-    <strong>E-mail:</strong>
-    <a href="mailto:isaacqueirozti@gmail.com">
-      isaacqueirozti@gmail.com
-    </a>
-  </p>
+  <h2 id="seguranca">10. Segurança das informações</h2>
+  <p>Adotamos medidas técnicas e organizacionais adequadas ao risco para proteger os dados tratados pelo Gastei, incluindo:</p>
+  <ul>
+    <li>Comunicação criptografada em trânsito via HTTPS/TLS entre o aplicativo, o servidor do Gastei e as APIs do Google;</li>
+    <li>Criptografia local <strong>AES-256-GCM</strong> com chaves protegidas pelo <strong>Android Keystore</strong> para o texto das notificações enfileiradas e para o encapsulamento local da chave de backup automático no Drive;</li>
+    <li>Derivação de chave por <strong>PBKDF2-HMAC-SHA256</strong> (310.000 iterações) para proteção pela senha de recuperação no backup em nuvem;</li>
+    <li>Sanitização prévia de notificações antes do armazenamento e do envio para análise, além de pré-filtro determinístico no servidor para evitar envio desnecessário de mensagens não financeiras à IA;</li>
+    <li>Assinatura HMAC-SHA256 com expiração curta (máximo de 1 hora) para tokens temporários de validação Premium em memória.</li>
+  </ul>
+  <p>Embora apliquemos controles técnicos compatíveis com o estado da arte do aplicativo, nenhum sistema conectado à internet ou dispositivo eletrônico é totalmente imune a falhas, acessos indevidos caso o aparelho seja comprometido ou riscos inerentes ao próprio sistema operacional.</p>
+
+  <h2 id="retencao">11. Retenção e prazos de armazenamento</h2>
+  <p>Os prazos de retenção variam conforme o local e a natureza de cada registro:</p>
+  <ul>
+    <li><strong>Dados financeiros no aplicativo (<code>IndexedDB</code> e <code>localStorage</code>):</strong> permanecem no seu dispositivo por tempo indeterminado até que você exclua lançamentos específicos, limpe os dados do aplicativo/navegador ou desinstale o Gastei.</li>
+    <li><strong>Fila local de notificações no Android (<code>gastei_notif_queue.db</code>):</strong> o ciclo de vida varia conforme o estado de cada item:
+      <ul>
+        <li><strong><code>PENDING_AI</code> (aguardando análise ou revisão):</strong> são os registros recém-capturados que aguardam processamento ou decisão manual na tela de revisão (ou permanecem na fila em caso de falha temporária de rede/IA). A simples abertura ou leitura da fila para exibição não apaga nem altera o status desses itens. Embora possuam campo de expiração padrão de 7 dias, registros no estado <code>PENDING_AI</code> não são apagados automaticamente pela rotina atual de limpeza.</li>
+        <li><strong><code>FAILED_PERMANENT</code> (falha criptográfica permanente):</strong> registros marcados quando ocorre falha irrecuperável de descriptografia ou indisponibilidade da chave no Android Keystore. No comportamento atual do aplicativo, esses itens não são removidos pela limpeza automática nem possuem botão específico de limpeza na interface, e continuam contabilizados no limite máximo de <code>500</code> itens não resolvidos da fila (se o limite for atingido, novas capturas são recusadas até haver liberação).</li>
+        <li><strong><code>SYNCED_TO_WEB</code> (itens confirmados pelo usuário):</strong> quando você confirma uma notificação e a salva como despesa no <code>IndexedDB</code>, o registro correspondente na fila SQLite <strong>não é excluído no momento da confirmação</strong>; seu status passa para <code>SYNCED_TO_WEB</code>.</li>
+        <li><strong>Itens descartados (descarte manual pelo usuário ou classificação como não-despesa <code>NOT_AN_EXPENSE</code>):</strong> também <strong>não são excluídos no ato do descarte</strong>; passam para o estado <code>SYNCED_TO_WEB</code> com marcação interna de descarte.</li>
+        <li><strong>Regra real de exclusão da fila SQLite:</strong> itens em <code>SYNCED_TO_WEB</code> (tanto confirmados quanto descartados) tornam-se elegíveis para exclusão automática após <strong>24 horas</strong> contadas da criação (ou após <strong>7 dias</strong> da expiração padrão), porém <strong>a rotina automática de remoção só é executada quando uma nova notificação é capturada e gravada na fila</strong>. Se nenhuma nova notificação for capturada após esse prazo, esses registros permanecem no banco local até uma nova captura ou até a limpeza dos dados do aplicativo/desinstalação.</li>
+      </ul>
+    </li>
+    <li><strong>Servidor intermediário do Gastei (memória RAM):</strong> o servidor do Gastei não mantém banco de dados permanente de despesas, comprovantes ou notificações. Para evitar reprocessamento repetido e abusos, mantém apenas caches temporários em memória RAM — até <strong>60 registros por até 30 minutos</strong> para verificações de comprovantes e até <strong>80 registros por até 15 minutos</strong> para análises de notificações — além de janelas curtas em memória para limitação de taxa por IP ou hash de token. Esses dados desaparecem com o vencimento do prazo ou reinicialização do servidor.</li>
+    <li><strong>Google Gemini:</strong> após o encaminhamento pela API, eventual retenção, registro ou tratamento pelo Google observa os <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Termos da API Google Gemini</a> e as configurações do projeto de API utilizado.</li>
+    <li><strong>Backups no Google Drive (<code>appDataFolder</code>):</strong> permanecem na sua conta Google enquanto você não os remover, limitados às <strong>10 versões</strong> mais recentes mantidas pela rotação automática durante novos envios.</li>
+  </ul>
+
+  <h2 id="revogacao-e-exclusao">12. Revogação de consentimento, interrupção de captura e exclusão de dados</h2>
+  <p>É importante distinguir os efeitos reais de cada ação disponível no aplicativo e no sistema:</p>
+  <ul>
+    <li><strong>Revogar o consentimento de captura de notificações no aplicativo:</strong> atualiza imediatamente seu estado interno de consentimento e desativa a captura de notificações no Gastei, impedindo novas capturas futuras. Essa ação <strong>não</strong> revoga automaticamente a permissão concedida ao aplicativo nas configurações do sistema Android e <strong>não</strong> apaga itens já existentes na fila SQLite local nem despesas já salvas no <code>IndexedDB</code>.</li>
+    <li><strong>Pausar a captura, desmarcar bancos, encerrar a assinatura Premium ou revogar a permissão no Android:</strong> interrompe exclusivamente a captura de <strong>novas</strong> notificações a partir daquele momento, preservando o histórico já salvo.</li>
+    <li><strong>Exclusão de despesas, fila local e dados armazenados no dispositivo:</strong> despesas já salvas podem ser excluídas manualmente uma a uma dentro do aplicativo. Atualmente, <strong>não existe um botão dentro do aplicativo para apagar imediatamente toda a fila SQLite (<code>gastei_notif_queue.db</code>)</strong>: itens confirmados ou descartados (<code>SYNCED_TO_WEB</code>) dependem de uma nova captura após 24h/7d para serem purgados automaticamente, e itens <code>PENDING_AI</code> ou <code>FAILED_PERMANENT</code> permanecem armazenados localmente até decisão na revisão (no caso de <code>PENDING_AI</code>) ou até você utilizar a opção <strong>Limpar dados / Limpar armazenamento</strong> nas Configurações do Android (ou limpar dados do site na versão Web) ou <strong>desinstalar o aplicativo</strong>. Essas ações removem os dados locais armazenados pelo aplicativo no dispositivo (<code>IndexedDB</code>, <code>localStorage</code>, <code>gastei_notif_queue.db</code> e preferências nativas); contudo, eventuais cópias que tenham sido incluídas em backups automáticos do sistema operacional Android (conforme as regras descritas na Seção 3 para dados da WebView) podem permanecer sujeitas às regras próprias de backup, retenção e restauração do sistema Android e da conta do dispositivo.</li>
+    <li><strong>Exclusão e desconexão dos backups no Google Drive:</strong> ao tocar em <strong>Desconectar conta Google</strong> dentro do Gastei, o agendamento de backups automáticos (<code>WorkManager</code>) é cancelado, o arquivo local temporário de preparo do backup (<code>gastei_staged_backup_v1.json</code>) é removido e o vínculo local da conta é apagado. Contudo, <strong>essa ação não apaga os arquivos de backup já enviados anteriormente para a pasta oculta (<code>appDataFolder</code>) do seu Google Drive</strong>. Da mesma forma, revogar o acesso do Gastei em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Gerenciar permissões da Conta Google</a> apenas bloqueia novos acessos do app. Para excluir definitivamente os backups já gravados na pasta oculta do app no Drive, acesse o <strong>Google Drive</strong> na web, abra <strong>Configurações &gt; Gerenciar aplicativos</strong>, localize o Gastei e escolha excluir os dados ocultos do aplicativo.</li>
+  </ul>
+
+  <h2 id="direitos-usuario">13. Direitos do titular dos dados (LGPD)</h2>
+  <p>Nos termos da LGPD (art. 18), você possui direitos em relação aos seus dados pessoais, exercidos dentro das possibilidades reais da arquitetura local do aplicativo e dos recursos efetivamente expostos na interface:</p>
+  <ul>
+    <li><strong>Direitos exercidos diretamente por você na interface atual do aplicativo e no dispositivo:</strong>
+      <ul>
+        <li>acesso, visualização, edição e exclusão manual de despesas e lançamentos financeiros;</li>
+        <li>exportação de relatórios de despesas na tela de Histórico em formato de planilha (<strong>CSV/Excel</strong>) ou <strong>PDF</strong>;</li>
+        <li>cópia e restauração criptografada na sua própria conta do Google Drive (no plano Android Premium);</li>
+        <li>revogação do consentimento e pausa da captura de notificações no Android Premium;</li>
+        <li>revisão das opções de consentimento publicitário via botão <strong>Privacidade e consentimento</strong> do Google UMP (exibido na tela de Histórico quando aplicável na sua região);</li>
+        <li>remoção dos dados locais do aplicativo no aparelho por meio da limpeza de dados ou desinstalação (observadas as ressalvas sobre backups do sistema Android na Seção 3 e na Seção 12).</li>
+      </ul>
+    </li>
+    <li><strong>Diferenciação em relação a recursos apenas internos no código:</strong> embora existam rotinas técnicas implementadas no código-fonte para geração de pacotes de backup em formato JSON (como componente de backup local ainda não conectado à navegação atual), não há atualmente uma opção exposta ao usuário na interface do aplicativo para exportar ou importar arquivos JSON locais diretamente. Por essa razão, esta Política não promete exportação direta em JSON pela interface na versão vigente.</li>
+    <li><strong>Atendimento pelo controlador:</strong> por meio do canal de contato abaixo, você pode solicitar confirmação sobre os tipos de tratamento realizados pelo Gastei, esclarecimentos sobre o funcionamento da coleta e compartilhamento com terceiros e orientações sobre como utilizar os controles disponíveis no dispositivo ou na sua Conta Google.</li>
+    <li><strong>Limitação técnica transparente:</strong> como o Gastei não possui contas de usuário e não mantém banco de dados remoto com seu histórico financeiro ou identificadores pessoais, o responsável pelo aplicativo <strong>não possui meios técnicos para identificar, acessar, corrigir, exportar ou apagar remotamente</strong> dados armazenados exclusivamente no seu dispositivo ou na pasta pessoal (<code>appDataFolder</code>) do seu Google Drive, tampouco para alterar registros mantidos de forma independente pelo Google (aos quais se aplicam os controles e políticas da própria Conta Google).</li>
+  </ul>
+
+  <h2 id="criancas-adolescentes">14. Privacidade de crianças e adolescentes</h2>
+  <p>O Gastei é uma ferramenta de organização financeira pessoal não direcionada a crianças ou adolescentes menores de 18 anos e não realiza coleta intencional de cadastros ou dados pessoais desse público.</p>
+
+  <h2 id="alteracoes">15. Alterações nesta Política de Privacidade</h2>
+  <p>Esta Política de Privacidade poderá ser atualizada periodicamente para refletir aprimoramentos técnicos, novos recursos ou adequações legais. Sempre que houver atualização relevante, a versão revisada será publicada neste mesmo endereço com a respectiva data de atualização no topo da página.</p>
+
+  <h2 id="contato">16. Contato e identificação do responsável</h2>
+  <p>Em caso de dúvidas sobre esta Política de Privacidade, sobre o tratamento de dados no Gastei ou para solicitar esclarecimentos previstos na LGPD, entre em contato pelo canal abaixo:</p>
+  <ul>
+    <li><strong>Responsável / Controlador:</strong> Isaac Renan Queiroz da Silva</li>
+    <li><strong>E-mail de contato e privacidade:</strong> <a href="mailto:isaacqueirozti@gmail.com">isaacqueirozti@gmail.com</a></li>
+  </ul>
 
   <footer>
-    Gastei — Política de Privacidade.
+    <p>Política de Privacidade oficial do aplicativo Gastei.</p>
   </footer>
-
 </body>
 </html>
-
+```
